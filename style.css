@@ -1,10 +1,14 @@
-*{
+* {
   font-family: "Montserrat", sans-serif;
-  margin : 0;
-// background-color: black;
+  margin: 0;
   color: white;
+}
+
+body {
+  background-color: black;
   overflow: hidden;
 }
+
 .main{
     display: flex;
     height: 100vh;
